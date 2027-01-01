@@ -54,7 +54,17 @@
    "pdf": "files/2027-01_2027-02_flyer_ba6836a2.pdf",
    "file": "files/2027-01_2027-02_flyer_2f944a23.jpg",
    "preview": "files/2027-01_2027-02_flyer_2f944a23_s.jpg"
+  },
+  "2027-02_2027-03": {
+   "title": "2月・3月のお知らせ",
+   "months": [
+    "2027-02",
+    "2027-03"
+   ],
+   "pdf": "files/2027-02_2027-03_flyer_9f21aa85.pdf",
+   "file": "files/2027-02_2027-03_flyer_486a74b5.jpg",
+   "preview": "files/2027-02_2027-03_flyer_486a74b5_s.jpg"
   }
  },
- "updated": "2026-12-29 14:12"
+ "updated": "2027-01-01 11:44"
 }
